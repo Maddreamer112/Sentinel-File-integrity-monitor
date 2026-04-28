@@ -1,0 +1,15 @@
+{
+  "scanned_at": "2026-04-22T10:55:02.731202",
+  "baseline_date": "2026-04-22T10:54:53.572667",
+  "directory": "C:\\Users\\Anand\\Downloads\\Sentinel - File Integrity Monitor (FIM)\\my_folder",
+  "summary": {
+    "total_scanned": 3,
+    "unchanged": 3,
+    "modified": 0,
+    "added": 0,
+    "removed": 0
+  },
+  "modified": [],
+  "added": [],
+  "removed": []
+}
